@@ -24,7 +24,7 @@ const sections: LegalSection[] = [
   {
     heading: "Wallet & payments",
     body: [
-      "The Roastline wallet holds a prepaid balance you fund with your cards or Apple Pay. Orders are paid from this balance — your card is not charged per order.",
+      "The Roastline wallet holds a prepaid balance you fund with a card. Orders are paid from this balance — your card is not charged per order.",
       "Wallet balance is intended for purchases within the app. It is non-refundable to cash except where required by law, and it does not expire. Top-ups are processed by our payment provider, Stripe.",
     ],
   },

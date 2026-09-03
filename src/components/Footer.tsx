@@ -44,6 +44,7 @@ export function Footer() {
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-cream/55 sm:flex-row">
           <p>© {new Date().getFullYear()} The Roastline. EST. 26.</p>
           <div className="flex items-center gap-5">
+            <a href="/support" className="hover:text-cream">Support</a>
             <a href="/privacy" className="hover:text-cream">Privacy</a>
             <a href="/terms" className="hover:text-cream">Terms</a>
           </div>
