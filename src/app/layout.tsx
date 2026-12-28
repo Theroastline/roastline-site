@@ -26,11 +26,11 @@ const satoshi = localFont({
 export const metadata: Metadata = {
   title: "The Roastline — Ride the coffee line",
   description:
-    "Order ahead from your favorite local roasters. Skip the line, pay from your wallet, and earn as you sip. The Roastline connects coffee lovers with independent coffee shops.",
+    "Order ahead from your favorite local roasters. Skip the line, pay from your wallet, and save as you sip. The Roastline connects coffee lovers with independent coffee shops.",
   openGraph: {
     title: "The Roastline — Ride the coffee line",
     description:
-      "Order ahead from your favorite local roasters. Skip the line, pay from your wallet, and earn as you sip.",
+      "Order ahead from your favorite local roasters. Skip the line, pay from your wallet, and save as you sip.",
     type: "website",
   },
 };
