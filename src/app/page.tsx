@@ -251,8 +251,8 @@ function HowItWorks() {
       body: "You don't spend a dollar until a customer walks through the door and redeems a discount.",
     },
     {
-      title: "Build Loyalty",
-      body: "Keep them coming back with in-app loyalty stamps, limited offers, and “favorite café” perks.",
+      title: "Bring Them Back",
+      body: "Keep them coming back with your own discounts and one-tap favorites.",
     },
   ];
   return (
